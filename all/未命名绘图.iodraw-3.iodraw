@@ -19,8 +19,8 @@
         <mxCell id="0mQVgvkzhqo8spkvr67i-5" value="与后端创建连接并转发HTTP内容" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="600" y="40" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="0mQVgvkzhqo8spkvr67i-6" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="290" y="140" width="120" height="60" as="geometry" />
+        <mxCell id="0mQVgvkzhqo8spkvr67i-6" value="接收TCP" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="160" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
