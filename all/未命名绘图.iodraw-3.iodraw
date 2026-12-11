@@ -36,7 +36,7 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="CtZAD1JusIxKFtL1jtYl-5" target="CtZAD1JusIxKFtL1jtYl-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="CtZAD1JusIxKFtL1jtYl-13" value="交给TCP" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="CtZAD1JusIxKFtL1jtYl-12">
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-13" value="交给TCP（假设不会进行分段）" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="CtZAD1JusIxKFtL1jtYl-12">
           <mxGeometry x="-0.1333" y="-1" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
