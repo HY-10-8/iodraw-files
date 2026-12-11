@@ -33,8 +33,11 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-1" value="你好" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="400" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="CtZAD1JusIxKFtL1jtYl-5" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-5" value="你好" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-8" value="请求头&lt;div&gt;GET /index.html HTTP/1.1 ....&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="520" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
