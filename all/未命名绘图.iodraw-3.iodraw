@@ -182,8 +182,8 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-55" value="TLS加密数据" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1040" y="640" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="CtZAD1JusIxKFtL1jtYl-59" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;TLS协议时，会在发送ClientHello的时候，通过SNI扩展携带域名&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1370" y="535" width="60" height="55" as="geometry" />
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-59" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;TLS协议时，会在发送ClientHello的时候，通过SNI扩展携带域名&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="535" width="120" height="45" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
