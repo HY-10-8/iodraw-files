@@ -33,6 +33,14 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-1" value="你好" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="400" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="CtZAD1JusIxKFtL1jtYl-5" target="CtZAD1JusIxKFtL1jtYl-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-13" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="CtZAD1JusIxKFtL1jtYl-12">
+          <mxGeometry x="-0.1333" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="CtZAD1JusIxKFtL1jtYl-5" value="你好" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="520" width="120" height="60" as="geometry" />
         </mxCell>
@@ -40,10 +48,10 @@
           <mxGeometry x="280" y="520" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="CtZAD1JusIxKFtL1jtYl-10" value="你好" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="410" y="530" width="120" height="60" as="geometry" />
+          <mxGeometry x="400" y="640" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="CtZAD1JusIxKFtL1jtYl-11" value="请求头&lt;div&gt;GET /index.html HTTP/1.1 ....&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="290" y="530" width="120" height="60" as="geometry" />
+          <mxGeometry x="280" y="640" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
