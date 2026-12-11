@@ -4,23 +4,26 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="0mQVgvkzhqo8spkvr67i-1" value="客户端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="0mQVgvkzhqo8spkvr67i-1" value="客户端" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="80" y="200" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="0mQVgvkzhqo8spkvr67i-2" value="后端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="0mQVgvkzhqo8spkvr67i-2" value="后端" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1000" y="200" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="0mQVgvkzhqo8spkvr67i-3" value="接收HTTP" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="0mQVgvkzhqo8spkvr67i-3" value="接收HTTP" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="280" y="40" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="0mQVgvkzhqo8spkvr67i-4" value="解析HTTP" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="0mQVgvkzhqo8spkvr67i-4" value="解析HTTP" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="440" y="40" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="0mQVgvkzhqo8spkvr67i-5" value="与后端创建连接并转发HTTP内容" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="0mQVgvkzhqo8spkvr67i-5" value="与后端创建连接并转发HTTP内容" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="600" y="40" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="0mQVgvkzhqo8spkvr67i-6" value="接收TCP" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="0mQVgvkzhqo8spkvr67i-6" value="接收TCP" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="280" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="400" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
