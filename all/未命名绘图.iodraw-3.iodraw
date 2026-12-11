@@ -70,13 +70,13 @@
           <mxGeometry x="400" y="760" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="CtZAD1JusIxKFtL1jtYl-17" value="你好" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="760" y="760" width="120" height="60" as="geometry" />
+          <mxGeometry x="825" y="760" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="CtZAD1JusIxKFtL1jtYl-18" value="请求头&lt;div&gt;GET /index.html HTTP/1.1 ....&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="640" y="760" width="120" height="60" as="geometry" />
+          <mxGeometry x="705" y="760" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="CtZAD1JusIxKFtL1jtYl-19" value="TCP头&lt;div&gt;源端口、目的端口...&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="520" y="760" width="120" height="60" as="geometry" />
+          <mxGeometry x="585" y="760" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
