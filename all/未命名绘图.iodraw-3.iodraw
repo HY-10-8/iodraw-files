@@ -39,6 +39,12 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-8" value="请求头&lt;div&gt;GET /index.html HTTP/1.1 ....&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="520" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-10" value="你好" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="410" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-11" value="请求头&lt;div&gt;GET /index.html HTTP/1.1 ....&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
