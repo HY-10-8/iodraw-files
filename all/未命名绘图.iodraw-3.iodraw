@@ -182,6 +182,9 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-55" value="TLS加密数据" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1040" y="640" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-58" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1335" y="528" width="50" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
