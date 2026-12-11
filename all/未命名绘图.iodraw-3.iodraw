@@ -25,10 +25,20 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="CtZAD1JusIxKFtL1jtYl-1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="460" y="560" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="460" y="510" />
+              <mxPoint x="461" y="510" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="CtZAD1JusIxKFtL1jtYl-1" value="你好" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-3" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="580" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.508;entryY=0.15;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="CtZAD1JusIxKFtL1jtYl-3" target="CtZAD1JusIxKFtL1jtYl-3">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
