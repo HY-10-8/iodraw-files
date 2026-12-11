@@ -99,8 +99,10 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-28" value="TCP头&lt;div&gt;源端口、目的端口...&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="640" y="880" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="CtZAD1JusIxKFtL1jtYl-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CtZAD1JusIxKFtL1jtYl-34" target="CtZAD1JusIxKFtL1jtYl-38">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="CtZAD1JusIxKFtL1jtYl-34">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="510" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="CtZAD1JusIxKFtL1jtYl-33" value="用户发送HTTPS请求" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="CtZAD1JusIxKFtL1jtYl-32">
           <mxGeometry x="-0.1333" y="-5" relative="1" as="geometry">
