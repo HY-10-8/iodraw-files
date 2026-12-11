@@ -67,7 +67,7 @@
         <mxCell id="CtZAD1JusIxKFtL1jtYl-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="CtZAD1JusIxKFtL1jtYl-16" target="CtZAD1JusIxKFtL1jtYl-24">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="CtZAD1JusIxKFtL1jtYl-31" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="CtZAD1JusIxKFtL1jtYl-30">
+        <mxCell id="CtZAD1JusIxKFtL1jtYl-31" value="链路层-以太网" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="CtZAD1JusIxKFtL1jtYl-30">
           <mxGeometry x="-0.2" y="4" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
