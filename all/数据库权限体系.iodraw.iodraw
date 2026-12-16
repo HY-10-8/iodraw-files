@@ -29,8 +29,8 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="400" y="1030" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="350" y="920" />
-              <mxPoint x="410" y="920" />
+              <mxPoint x="350" y="970" />
+              <mxPoint x="410" y="970" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -96,6 +96,9 @@
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-34" value="角色之间可以实现继承" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="340" y="930" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-35" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="830" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
