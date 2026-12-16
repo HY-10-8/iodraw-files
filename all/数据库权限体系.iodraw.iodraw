@@ -23,10 +23,10 @@
           <mxGeometry x="400" y="440" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-8" value="用户" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="400" y="1241" width="120" height="60" as="geometry" />
+          <mxGeometry x="280" y="1320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-9" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="1040" width="120" height="60" as="geometry" />
+          <mxGeometry x="320" y="1040" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-10" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="80" y="1160" width="120" height="60" as="geometry" />
@@ -44,7 +44,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-15" value="PG的底层，用户与角色都等同于角色，区别在于是否具有Login登录权限" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="210" y="1160" width="220" height="60" as="geometry" />
+          <mxGeometry x="210" y="1170" width="220" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-16" value="scheam" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="640" y="960" width="120" height="60" as="geometry" />
