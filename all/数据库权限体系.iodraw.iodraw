@@ -29,9 +29,8 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="400" y="1030" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="350" y="1020" />
-              <mxPoint x="460" y="1020" />
-              <mxPoint x="460" y="1040" />
+              <mxPoint x="350" y="920" />
+              <mxPoint x="410" y="920" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -94,6 +93,9 @@
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-30" value="将角色授予给用户" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="320" y="1175" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-34" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="350" y="890" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
