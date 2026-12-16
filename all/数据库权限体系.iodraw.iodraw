@@ -70,6 +70,9 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-20" target="IH-_UkmCD9Orqx8f04lJ-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-20" target="IH-_UkmCD9Orqx8f04lJ-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-20" value="对象权限" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="640" y="1160" width="120" height="60" as="geometry" />
         </mxCell>
@@ -114,6 +117,9 @@
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-43" value="数据库" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="880" y="820" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-45" value="连接、创建schema、创建临时表" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="760" y="820" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
