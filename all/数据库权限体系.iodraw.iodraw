@@ -1,71 +1,71 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="zjj7JHVGQq_Wr7sP6BWO">
-    <mxGraphModel dx="2603" dy="738" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1434" dy="738" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-1" value="用户" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="150" y="40" width="120" height="60" as="geometry" />
+          <mxGeometry x="160" y="120" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-3" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="150" y="240" width="120" height="60" as="geometry" />
+          <mxGeometry x="160" y="320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-4" value="系统权限" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="390" y="40" width="120" height="60" as="geometry" />
+          <mxGeometry x="400" y="120" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-5" value="对象权限" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="390" y="240" width="120" height="60" as="geometry" />
+          <mxGeometry x="400" y="320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-6" value="表" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="550" y="360" width="120" height="60" as="geometry" />
+          <mxGeometry x="560" y="440" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-7" value="索引" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="390" y="360" width="120" height="60" as="geometry" />
+          <mxGeometry x="400" y="440" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-8" value="用户" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="310" y="1360" width="120" height="60" as="geometry" />
+          <mxGeometry x="320" y="1440" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-9" target="IH-_UkmCD9Orqx8f04lJ-9">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="390" y="1110" as="targetPoint" />
+            <mxPoint x="400" y="1190" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="340" y="1050" />
-              <mxPoint x="400" y="1050" />
+              <mxPoint x="350" y="1130" />
+              <mxPoint x="410" y="1130" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-9" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="310" y="1120" width="120" height="60" as="geometry" />
+          <mxGeometry x="320" y="1200" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-10" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="-10" y="1240" width="120" height="60" as="geometry" />
+          <mxGeometry y="1320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-11" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-10">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="260" y="1150" as="sourcePoint" />
-            <mxPoint x="310" y="1100" as="targetPoint" />
+            <mxPoint x="270" y="1230" as="sourcePoint" />
+            <mxPoint x="320" y="1180" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-12" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-9" target="IH-_UkmCD9Orqx8f04lJ-10">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="530" y="1180" as="sourcePoint" />
-            <mxPoint x="580" y="1130" as="targetPoint" />
+            <mxPoint x="540" y="1260" as="sourcePoint" />
+            <mxPoint x="590" y="1210" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-15" value="PG的底层，用户与角色都等同于角色，区别在于是否具有Login登录权限" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="30" y="1155" width="220" height="60" as="geometry" />
+          <mxGeometry x="40" y="1235" width="220" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-16" value="scheam" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="870" y="1000" width="120" height="60" as="geometry" />
+          <mxGeometry x="880" y="1080" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-17" value="表" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1030" y="1120" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="1200" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-18" value="视图" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1030" y="1240" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="1320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-19" value="索引" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1230" y="1240" width="120" height="60" as="geometry" />
+          <mxGeometry x="1240" y="1320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-20" target="IH-_UkmCD9Orqx8f04lJ-16">
           <mxGeometry relative="1" as="geometry" />
@@ -74,61 +74,61 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-20" value="对象权限" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="630" y="1240" width="120" height="60" as="geometry" />
+          <mxGeometry x="640" y="1320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-22" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-20">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="540" y="1380" as="sourcePoint" />
-            <mxPoint x="590" y="1330" as="targetPoint" />
+            <mxPoint x="550" y="1460" as="sourcePoint" />
+            <mxPoint x="600" y="1410" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-25" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-9" target="IH-_UkmCD9Orqx8f04lJ-20">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="530" y="1260" as="sourcePoint" />
-            <mxPoint x="580" y="1210" as="targetPoint" />
+            <mxPoint x="540" y="1340" as="sourcePoint" />
+            <mxPoint x="590" y="1290" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-28" value="给角色授予对象权限" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="490" y="1170" width="60" height="30" as="geometry" />
+          <mxGeometry x="500" y="1250" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-29" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-9">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="340" y="1290" as="sourcePoint" />
-            <mxPoint x="390" y="1240" as="targetPoint" />
+            <mxPoint x="350" y="1370" as="sourcePoint" />
+            <mxPoint x="400" y="1320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-30" value="将角色授予给用户" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="310" y="1255" width="60" height="30" as="geometry" />
+          <mxGeometry x="320" y="1335" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-34" value="角色之间可以实现继承" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="330" y="1010" width="80" height="30" as="geometry" />
+          <mxGeometry x="340" y="1090" width="80" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-35" value="所有者" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="470" y="920" width="120" height="60" as="geometry" />
+          <mxGeometry x="480" y="1000" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-36" value="PG没有单独的索引权限，而是通过所属表的权限来间接管理的" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1350" y="1240" width="170" height="49" as="geometry" />
+          <mxGeometry x="1360" y="1320" width="170" height="49" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-38" value="PUBLIC表示所有用户，在授权时使用" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="220" y="1050" width="120" height="50" as="geometry" />
+          <mxGeometry x="230" y="1130" width="120" height="50" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-41" value="通过USAGE授权" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="730" y="1000" width="100" height="30" as="geometry" />
+          <mxGeometry x="740" y="1080" width="100" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-43" value="数据库" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="870" y="880" width="120" height="60" as="geometry" />
+          <mxGeometry x="880" y="960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-45" value="连接、创建schema、创建临时表" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="750" y="880" width="120" height="30" as="geometry" />
+          <mxGeometry x="760" y="960" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-46" value="序列" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1030" y="1360" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="1440" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-48" value="函数" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1030" y="1480" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="1560" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-49" value="....." style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1030" y="1600" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="1680" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
