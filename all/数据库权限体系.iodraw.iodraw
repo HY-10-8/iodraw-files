@@ -59,7 +59,7 @@
           <mxGeometry x="880" y="1080" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-17" value="表" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1040" y="1200" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="1235" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-18" value="视图" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1040" y="1320" width="120" height="60" as="geometry" />
@@ -128,7 +128,7 @@
           <mxGeometry x="1040" y="1480" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-49" value="其他....." style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1040" y="1680" width="120" height="60" as="geometry" />
+          <mxGeometry x="1040" y="1560" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
