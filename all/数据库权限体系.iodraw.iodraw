@@ -73,6 +73,9 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-20" target="IH-_UkmCD9Orqx8f04lJ-43">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-20" target="IH-_UkmCD9Orqx8f04lJ-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-20" value="对象权限" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="640" y="1320" width="120" height="60" as="geometry" />
         </mxCell>
@@ -91,7 +94,7 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-28" value="给角色授予对象权限" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="500" y="1250" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="IH-_UkmCD9Orqx8f04lJ-29" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-9">
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-29" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=0;startArrow=classic;startFill=1;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-9">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="350" y="1370" as="sourcePoint" />
             <mxPoint x="400" y="1320" as="targetPoint" />
