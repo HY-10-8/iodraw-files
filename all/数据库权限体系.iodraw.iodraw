@@ -25,6 +25,11 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-8" value="用户" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="1280" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-9" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="1040" width="120" height="60" as="geometry" />
         </mxCell>
@@ -84,9 +89,6 @@
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-30" value="将角色授予给用户" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="320" y="1175" width="60" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="IH-_UkmCD9Orqx8f04lJ-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-9" target="IH-_UkmCD9Orqx8f04lJ-9">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
