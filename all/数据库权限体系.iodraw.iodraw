@@ -124,10 +124,10 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-46" value="序列" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1040" y="1440" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="IH-_UkmCD9Orqx8f04lJ-48" value="函数" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-48" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1040" y="1560" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="IH-_UkmCD9Orqx8f04lJ-49" value="....." style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-49" value="其他....." style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1040" y="1680" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
