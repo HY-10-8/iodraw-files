@@ -43,8 +43,8 @@
             <mxPoint x="590" y="1050" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IH-_UkmCD9Orqx8f04lJ-15" value="PG的底层，，用户与" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="460" y="880" width="60" height="60" as="geometry" />
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-15" value="PG的底层，用户与角色都等同于角色，区别在于是否具有Login登录权限" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="460" y="880" width="190" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
