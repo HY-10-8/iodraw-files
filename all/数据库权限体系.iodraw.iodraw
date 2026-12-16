@@ -22,8 +22,11 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-7" value="索引" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="440" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-8" value="用户" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="1320" width="120" height="60" as="geometry" />
+          <mxGeometry x="320" y="1280" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-9" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="1040" width="120" height="60" as="geometry" />
