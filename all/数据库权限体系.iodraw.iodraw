@@ -101,7 +101,7 @@
           <mxGeometry x="640" y="840" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-36" value="PG没有单独的索引权限，而是通过所属表的权限来间接管理的" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1060" y="1241" width="60" height="30" as="geometry" />
+          <mxGeometry x="1040" y="1241" width="170" height="49" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
