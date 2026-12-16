@@ -116,10 +116,10 @@
           <mxGeometry x="740" y="1080" width="100" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-43" value="数据库" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="880" y="980" width="120" height="60" as="geometry" />
+          <mxGeometry x="880" y="960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-45" value="连接、创建schema、创建临时表" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="760" y="980" width="120" height="30" as="geometry" />
+          <mxGeometry x="760" y="960" width="120" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
