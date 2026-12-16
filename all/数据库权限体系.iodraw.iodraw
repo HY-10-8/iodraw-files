@@ -16,6 +16,12 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-5" value="对象权限" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="400" y="320" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-6" value="表" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="180" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-7" value="索引" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
