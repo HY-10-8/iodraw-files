@@ -31,17 +31,26 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-10" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="320" y="960" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="IH-_UkmCD9Orqx8f04lJ-11" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-10">
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-11" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-14" target="IH-_UkmCD9Orqx8f04lJ-10">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="270" y="1070" as="sourcePoint" />
             <mxPoint x="320" y="1020" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IH-_UkmCD9Orqx8f04lJ-12" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-12" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-9" target="IH-_UkmCD9Orqx8f04lJ-10">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="540" y="1100" as="sourcePoint" />
             <mxPoint x="590" y="1050" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-13" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="283" y="1120" as="sourcePoint" />
+            <mxPoint x="358" y="1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-14" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="310" y="1045" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
