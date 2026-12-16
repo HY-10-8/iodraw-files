@@ -82,6 +82,9 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-20" target="IH-_UkmCD9Orqx8f04lJ-46">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-20" target="IH-_UkmCD9Orqx8f04lJ-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-20" value="对象权限" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="640" y="1320" width="120" height="60" as="geometry" />
         </mxCell>
@@ -141,6 +144,9 @@
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-50" value="直接授权给用户" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="520" y="1420" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-20" target="IH-_UkmCD9Orqx8f04lJ-49">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
