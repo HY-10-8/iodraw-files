@@ -76,11 +76,14 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-28" value="给角色授予对象权限" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="500" y="1090" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="IH-_UkmCD9Orqx8f04lJ-29" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-29" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-8" target="IH-_UkmCD9Orqx8f04lJ-9">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="350" y="1210" as="sourcePoint" />
             <mxPoint x="400" y="1160" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-30" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="1175" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
