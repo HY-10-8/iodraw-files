@@ -44,7 +44,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-15" value="PG的底层，用户与角色都等同于角色，区别在于是否具有Login登录权限" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="120" y="1160" width="220" height="60" as="geometry" />
+          <mxGeometry x="40" y="1075" width="220" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-16" value="scheam" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="640" y="960" width="120" height="60" as="geometry" />
@@ -75,6 +75,12 @@
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-28" value="给角色授予对象权限" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="500" y="1090" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-29" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="1210" as="sourcePoint" />
+            <mxPoint x="400" y="1160" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
