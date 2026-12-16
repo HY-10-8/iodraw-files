@@ -65,7 +65,7 @@
           <mxGeometry x="920" y="1080" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-19" value="索引" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1190" y="1080" width="120" height="60" as="geometry" />
+          <mxGeometry x="920" y="1241" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-20" value="对象权限" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="640" y="1160" width="120" height="60" as="geometry" />
@@ -99,6 +99,9 @@
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-35" value="所有者" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="640" y="840" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-36" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="1241" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
