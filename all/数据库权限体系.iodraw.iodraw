@@ -23,7 +23,7 @@
           <mxGeometry x="400" y="440" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-8" value="用户" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="200" y="1120" width="120" height="60" as="geometry" />
+          <mxGeometry x="440" y="1241" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-9" value="角色" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="440" y="1120" width="120" height="60" as="geometry" />
@@ -50,7 +50,7 @@
           <mxGeometry x="640" y="960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-17" value="表" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="840" y="960" width="120" height="60" as="geometry" />
+          <mxGeometry x="920" y="960" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-18" value="视图" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="920" y="1080" width="120" height="60" as="geometry" />
