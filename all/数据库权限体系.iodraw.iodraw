@@ -85,6 +85,9 @@
         <mxCell id="IH-_UkmCD9Orqx8f04lJ-30" value="将角色授予给用户" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="320" y="1175" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="IH-_UkmCD9Orqx8f04lJ-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="IH-_UkmCD9Orqx8f04lJ-9" target="IH-_UkmCD9Orqx8f04lJ-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
