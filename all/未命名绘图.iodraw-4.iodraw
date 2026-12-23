@@ -82,7 +82,7 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-37" value="" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;" vertex="1" parent="1">
           <mxGeometry x="990" width="20" height="520" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-38" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.385;entryY=0.65;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="qzM6_T49RPPwM-oqHirk-37">
+        <mxCell id="qzM6_T49RPPwM-oqHirk-38" value="" style="endArrow=none;startArrow=classic;html=1;rounded=0;entryX=0.385;entryY=0.65;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;" edge="1" parent="1" target="qzM6_T49RPPwM-oqHirk-37">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="600" y="200" as="sourcePoint" />
             <mxPoint x="760" y="190" as="targetPoint" />
@@ -127,7 +127,7 @@
             <mxPoint x="960" y="-40" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-55" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="qzM6_T49RPPwM-oqHirk-55" value="域名解析" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="775" y="-50" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
