@@ -23,7 +23,7 @@
           <mxGeometry x="440" y="320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-9" value="外网防火墙" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="200" y="440" width="560" height="50" as="geometry" />
+          <mxGeometry x="200" y="440" width="600" height="50" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-10" value="外网客户端" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="440" y="600" width="120" height="60" as="geometry" />
