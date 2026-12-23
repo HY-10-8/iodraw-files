@@ -169,11 +169,14 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-69" value="&lt;div style=&quot;text-align: start;&quot;&gt;重定向到：https://sso.zlsoft.cn/&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="530" y="1320" width="170" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-70" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.309;entryY=0.45;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="qzM6_T49RPPwM-oqHirk-64">
+        <mxCell id="qzM6_T49RPPwM-oqHirk-70" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.309;entryY=0.45;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.312;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="qzM6_T49RPPwM-oqHirk-67" target="qzM6_T49RPPwM-oqHirk-64">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="380" y="1450" as="sourcePoint" />
             <mxPoint x="430" y="1400" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="qzM6_T49RPPwM-oqHirk-71" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1400" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
