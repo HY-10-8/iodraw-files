@@ -118,9 +118,6 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-49" value="域名解析" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="230" y="60" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-51" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
-          <mxGeometry x="400" y="160" width="200" height="260" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
