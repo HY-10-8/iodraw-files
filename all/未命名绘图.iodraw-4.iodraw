@@ -106,6 +106,9 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-27" value="安装包下载服务&lt;div&gt;9.132&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1280" y="80" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="qzM6_T49RPPwM-oqHirk-28" value="调用新标准&lt;div&gt;9.136&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
