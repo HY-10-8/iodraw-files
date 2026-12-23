@@ -47,19 +47,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-21" value="外网DNS" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="740" y="730" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-24" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="qzM6_T49RPPwM-oqHirk-10" target="qzM6_T49RPPwM-oqHirk-21">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="590" y="775" as="sourcePoint" />
-            <mxPoint x="720" y="660" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-25" value="" style="endArrow=none;html=1;rounded=0;startArrow=classic;startFill=1;endFill=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="qzM6_T49RPPwM-oqHirk-10">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="620" y="800" as="sourcePoint" />
-            <mxPoint x="720" y="700" as="targetPoint" />
-          </mxGeometry>
+          <mxGeometry x="720" y="760" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-26" value="&lt;div&gt;配套文档服务&lt;/div&gt;docs.zsk.zlsoft.com&lt;div&gt;9.225&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="360" width="120" height="60" as="geometry" />
@@ -114,6 +102,12 @@
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-44" value="外网请求转发" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="520" y="440" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qzM6_T49RPPwM-oqHirk-46" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="620" y="790" as="sourcePoint" />
+            <mxPoint x="670" y="740" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
