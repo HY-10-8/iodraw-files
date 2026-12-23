@@ -38,7 +38,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-19" value="hrs.zlsoft.cn-域名访问" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="500" y="600" width="150" height="30" as="geometry" />
+          <mxGeometry x="500" y="600" width="140" height="30" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-20" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="qzM6_T49RPPwM-oqHirk-9" target="qzM6_T49RPPwM-oqHirk-8">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
