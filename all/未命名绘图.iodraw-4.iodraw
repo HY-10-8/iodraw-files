@@ -103,6 +103,9 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-36" value="&lt;div&gt;统一身份认证&lt;/div&gt;SSO-9.105" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="240" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="qzM6_T49RPPwM-oqHirk-37" value="" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;" vertex="1" parent="1">
+          <mxGeometry x="990" y="-120" width="20" height="880" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
