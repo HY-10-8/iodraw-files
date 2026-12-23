@@ -7,9 +7,6 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-2" value="HRS-9.138" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="1080" y="120" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-3" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
-          <mxGeometry x="1080" y="240" width="80" height="80" as="geometry" />
-        </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-4" value="DNS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="80" width="120" height="60" as="geometry" />
         </mxCell>
@@ -103,8 +100,8 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-35" value="配套服务" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="1180" y="135" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-36" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="880" y="80" width="120" height="60" as="geometry" />
+        <mxCell id="qzM6_T49RPPwM-oqHirk-36" value="&lt;div&gt;统一身份认证&lt;/div&gt;SSO-9.105" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="240" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
