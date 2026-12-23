@@ -142,10 +142,10 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-60" value="SSO" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="680" y="1200" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-62" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.112;entryY=0.55;entryDx=0;entryDy=0;exitX=0.103;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="qzM6_T49RPPwM-oqHirk-64" target="qzM6_T49RPPwM-oqHirk-66">
+        <mxCell id="qzM6_T49RPPwM-oqHirk-62" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.112;entryY=0.55;entryDx=0;entryDy=0;exitX=0.103;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="240" y="1320" as="sourcePoint" />
-            <mxPoint x="480" y="1320" as="targetPoint" />
+            <mxPoint x="220" y="1317.7399999999998" as="sourcePoint" />
+            <mxPoint x="499" y="1322.96" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-63" value="访问地址：hrs.zlsoft.cn" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
