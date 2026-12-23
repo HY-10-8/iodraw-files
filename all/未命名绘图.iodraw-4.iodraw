@@ -103,7 +103,7 @@
             <mxPoint x="720" y="620" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-26" value="&lt;div&gt;配套文档服务&lt;/div&gt;docs.zsk.zlsoft.com" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="qzM6_T49RPPwM-oqHirk-26" value="&lt;div&gt;配套文档服务&lt;/div&gt;docs.zsk.zlsoft.com&lt;div&gt;9.225&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="480" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
