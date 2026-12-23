@@ -46,11 +46,6 @@
             <mxPoint x="500" y="380" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-42" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="qzM6_T49RPPwM-oqHirk-20">
-          <mxGeometry x="0.0857" y="5" relative="1" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-21" value="外网DNS" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="640" width="120" height="60" as="geometry" />
         </mxCell>
@@ -116,6 +111,9 @@
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-41" value="域名访问" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="260" y="200" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qzM6_T49RPPwM-oqHirk-44" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="520" y="440" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
