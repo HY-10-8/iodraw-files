@@ -4,9 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="qzM6_T49RPPwM-oqHirk-2" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
-          <mxGeometry x="1080" y="120" width="80" height="80" as="geometry" />
-        </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-4" value="内网DNS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="440" y="-80" width="120" height="60" as="geometry" />
         </mxCell>
@@ -47,28 +44,28 @@
           <mxGeometry x="1080" y="360" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-27" value="安装包下载服务&lt;div&gt;9.132&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="-80" width="120" height="60" as="geometry" />
+          <mxGeometry x="1320" y="-80" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-28" value="调用新标准&lt;div&gt;9.136:8086&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" width="120" height="60" as="geometry" />
+          <mxGeometry x="1320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-29" value="&lt;div&gt;转换程序&lt;/div&gt;9.136:9150" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="80" width="120" height="60" as="geometry" />
+          <mxGeometry x="1320" y="80" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-31" value="&lt;div&gt;统一数据源&lt;/div&gt;9.136:5001" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="160" width="120" height="60" as="geometry" />
+          <mxGeometry x="1320" y="160" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-32" value="生成注册码&lt;div&gt;9.136:5052&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="240" width="120" height="60" as="geometry" />
+          <mxGeometry x="1320" y="240" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-33" value="生成包&lt;div&gt;9.134&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="320" width="120" height="60" as="geometry" />
+          <mxGeometry x="1320" y="320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-34" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1250" y="-50" width="20" height="400" as="geometry" />
+          <mxGeometry x="1290" y="-50" width="20" height="400" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-35" value="配套服务" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="1180" y="135" width="60" height="30" as="geometry" />
+          <mxGeometry x="1220" y="135" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-36" value="&lt;div&gt;统一身份认证&lt;/div&gt;SSO-9.105" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1080" y="240" width="120" height="60" as="geometry" />
@@ -134,7 +131,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-57" value="HRS-正式服务&lt;div&gt;9.138&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1080" y="40" width="120" height="60" as="geometry" />
+          <mxGeometry x="1080" y="120" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
