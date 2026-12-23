@@ -95,7 +95,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-40" value="通过IP转发请求" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="760" y="320" width="110" height="30" as="geometry" />
+          <mxGeometry x="760" y="320" width="90" height="30" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-44" value="外网请求转发" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="520" y="440" width="110" height="30" as="geometry" />
@@ -131,7 +131,7 @@
           <mxGeometry x="775" y="-50" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-56" value="通过域名访问" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="760" y="160" width="60" height="30" as="geometry" />
+          <mxGeometry x="760" y="160" width="80" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
