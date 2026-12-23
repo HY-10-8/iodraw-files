@@ -133,8 +133,8 @@
             <mxPoint x="260" y="220" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-57" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1080" y="40" width="130" height="65" as="geometry" />
+        <mxCell id="qzM6_T49RPPwM-oqHirk-57" value="HRS-正式服务&lt;div&gt;9.138&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="40" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
