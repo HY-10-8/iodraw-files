@@ -88,8 +88,8 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-21" value="外网DNS" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="520" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-22" value="" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1000" y="370" width="120" height="60" as="geometry" />
+        <mxCell id="qzM6_T49RPPwM-oqHirk-23" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="360" width="80" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
