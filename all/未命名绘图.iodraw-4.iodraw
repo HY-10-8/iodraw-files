@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="ks-fy8Hn-E7UpfYY3hqE">
-    <mxGraphModel dx="2074" dy="1098" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="2074" dy="1925" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -104,25 +104,25 @@
           <mxGeometry x="1080" y="360" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-27" value="安装包下载服务&lt;div&gt;9.132&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="80" width="120" height="60" as="geometry" />
+          <mxGeometry x="1280" y="-80" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-28" value="调用新标准&lt;div&gt;9.136:8086&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="160" width="120" height="60" as="geometry" />
+          <mxGeometry x="1280" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-29" value="&lt;div&gt;转换程序&lt;/div&gt;9.136:9150" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="240" width="120" height="60" as="geometry" />
+          <mxGeometry x="1280" y="80" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-31" value="&lt;div&gt;统一数据源&lt;/div&gt;9.136:5001" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="320" width="120" height="60" as="geometry" />
+          <mxGeometry x="1280" y="160" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-32" value="生成注册码&lt;div&gt;9.136:5052&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="400" width="120" height="60" as="geometry" />
+          <mxGeometry x="1280" y="240" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-33" value="生成包&lt;div&gt;9.134&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="1280" y="480" width="120" height="60" as="geometry" />
+          <mxGeometry x="1280" y="320" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-34" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" vertex="1" parent="1">
-          <mxGeometry x="1250" y="110" width="20" height="120" as="geometry" />
+          <mxGeometry x="1250" y="-50" width="20" height="400" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
