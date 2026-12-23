@@ -160,7 +160,7 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-67" value="" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;" vertex="1" parent="1">
           <mxGeometry x="730" y="1260" width="20" height="580" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-68" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="qzM6_T49RPPwM-oqHirk-68" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.179;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.171;entryY=0.6;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="qzM6_T49RPPwM-oqHirk-66" target="qzM6_T49RPPwM-oqHirk-67">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="600" y="1330" as="sourcePoint" />
             <mxPoint x="650" y="1280" as="targetPoint" />
