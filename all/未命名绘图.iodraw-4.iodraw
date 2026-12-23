@@ -109,7 +109,7 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-47" value="域名解析" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="600" y="760" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-48" value="" style="endArrow=classic;startArrow=none;html=1;rounded=0;startFill=0;" edge="1" parent="1" source="qzM6_T49RPPwM-oqHirk-5" target="qzM6_T49RPPwM-oqHirk-4">
+        <mxCell id="qzM6_T49RPPwM-oqHirk-48" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="qzM6_T49RPPwM-oqHirk-5" target="qzM6_T49RPPwM-oqHirk-4">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="250" y="130" as="sourcePoint" />
             <mxPoint x="300" y="80" as="targetPoint" />
