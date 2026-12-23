@@ -7,6 +7,12 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-1" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
           <mxGeometry x="450" y="250" width="80" height="80" as="geometry" />
         </mxCell>
+        <mxCell id="qzM6_T49RPPwM-oqHirk-2" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="960" y="120" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qzM6_T49RPPwM-oqHirk-3" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="960" y="240" width="80" height="80" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
