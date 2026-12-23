@@ -46,6 +46,11 @@
             <mxPoint x="500" y="380" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="qzM6_T49RPPwM-oqHirk-42" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="qzM6_T49RPPwM-oqHirk-20">
+          <mxGeometry x="0.0857" y="5" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="qzM6_T49RPPwM-oqHirk-21" value="外网DNS" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="720" y="640" width="120" height="60" as="geometry" />
         </mxCell>
