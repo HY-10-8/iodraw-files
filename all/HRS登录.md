@@ -6,7 +6,7 @@ sequenceDiagram
 
     C ->>+ H: 访问地址: hrs.zlsoft.cn
     H ->> C: 返回登录页面
-    H ->>+ S: 登录页面ifream内嵌访问SSO: https://sso.zlsoft.cn/
+    H ->>+ C: 登录页面ifream内嵌访问SSO: https://sso.zlsoft.cn/
 
     S ->> C: 返回统一身份认证提供的登录页面
 
