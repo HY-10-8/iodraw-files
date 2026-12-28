@@ -133,51 +133,6 @@
         <mxCell id="qzM6_T49RPPwM-oqHirk-57" value="HRS-正式服务&lt;div&gt;9.138&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="1080" y="120" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-58" value="用户端" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="160" y="1200" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-59" value="HRS" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="440" y="1200" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-60" value="SSO" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="680" y="1200" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-62" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.103;entryY=0.7;entryDx=0;entryDy=0;exitX=0.103;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" parent="1" target="qzM6_T49RPPwM-oqHirk-66" edge="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="220" y="1319.7399999999998" as="sourcePoint" />
-            <mxPoint x="499" y="1324.96" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-63" value="访问地址：hrs.zlsoft.cn" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="260" y="1290" width="180" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-64" value="" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;" parent="1" vertex="1">
-          <mxGeometry x="210" y="1260" width="20" height="580" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-66" value="" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;" parent="1" vertex="1">
-          <mxGeometry x="490" y="1260" width="20" height="580" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-67" value="" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;" parent="1" vertex="1">
-          <mxGeometry x="730" y="1260" width="20" height="580" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-68" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.171;entryY=0.6;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="qzM6_T49RPPwM-oqHirk-67" edge="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="500" y="1359" as="sourcePoint" />
-            <mxPoint x="650" y="1280" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-69" value="&lt;div style=&quot;text-align: start;&quot;&gt;重定向到：https://sso.zlsoft.cn/&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="530" y="1320" width="170" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-70" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.309;entryY=0.45;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.312;exitY=0.55;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="qzM6_T49RPPwM-oqHirk-67" target="qzM6_T49RPPwM-oqHirk-64" edge="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="380" y="1450" as="sourcePoint" />
-            <mxPoint x="430" y="1400" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="qzM6_T49RPPwM-oqHirk-71" value="返回统一身份认证提供的登录页面" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="340" y="1400" width="310" height="30" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
