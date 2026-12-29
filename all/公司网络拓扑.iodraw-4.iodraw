@@ -205,7 +205,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-21" value="HTTP/1.1：nginx开源版本不支持配置 HTTP/2 upstream&lt;br&gt;不压缩：为了处理HRS的登录页面，内嵌的sso域名（映射成固定ip）" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="240" y="2120" width="390" height="30" as="geometry" />
+          <mxGeometry x="240" y="2100" width="390" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
