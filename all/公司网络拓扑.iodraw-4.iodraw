@@ -156,11 +156,11 @@
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-5" value="" style="shape=crossbar;whiteSpace=wrap;html=1;rounded=1;direction=south;" vertex="1" parent="1">
           <mxGeometry x="430" y="880" width="20" height="480" as="geometry" />
         </mxCell>
-        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-6" value="dns" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-6" value="DNS" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="880" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-7" value="外网" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="440" y="895" width="60" height="30" as="geometry" />
+          <mxGeometry x="410" y="895" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
