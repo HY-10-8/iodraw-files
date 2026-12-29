@@ -214,7 +214,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-23" value="需要返回content-length" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="900" y="2040" width="165" height="30" as="geometry" />
+          <mxGeometry x="900" y="2040" width="140" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
