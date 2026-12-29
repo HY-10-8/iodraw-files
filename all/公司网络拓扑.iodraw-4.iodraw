@@ -147,8 +147,14 @@
         <mxCell id="_9CYRxtrVcPg4OKR9ovp-2" value="备用服务器" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="640" y="1400" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="A3EZ9AEWaBtrhwIt9uCl-3" target="A3EZ9AEWaBtrhwIt9uCl-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-3" value="医院浏览器" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="1760" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="A3EZ9AEWaBtrhwIt9uCl-4" target="A3EZ9AEWaBtrhwIt9uCl-9">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-4" value="医院nginx" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="1760" width="120" height="60" as="geometry" />
