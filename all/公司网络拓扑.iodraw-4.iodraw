@@ -198,14 +198,14 @@
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-19" value="HTTP/2 + 透传压缩方式" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="880" y="1720" width="130" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-20" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.408;exitY=0.767;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="A3EZ9AEWaBtrhwIt9uCl-18">
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-20" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.408;exitY=0.767;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.115;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="A3EZ9AEWaBtrhwIt9uCl-18" target="A3EZ9AEWaBtrhwIt9uCl-21">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="260" y="1940" as="sourcePoint" />
             <mxPoint x="280" y="2090" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-21" value="HTTP/1.1：nginx开源版本不支持配置 HTTP/2 upstream&lt;br&gt;不压缩：为了处理HRS的登录页面，内嵌的sso域名（映射成固定ip）" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="240" y="2100" width="390" height="60" as="geometry" />
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-21" value="HTTP/1.1：nginx开源版本不支持配置 HTTP/2 upstream&lt;div&gt;&lt;br&gt;不压缩：为了处理HRS的登录页面，内嵌的sso域名（映射成固定ip）&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="240" y="2040" width="390" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
