@@ -204,8 +204,14 @@
             <mxPoint x="280" y="2090" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-21" value="HTTP/1.1：nginx开源版本不支持配置 HTTP/2 upstream&lt;div style=&quot;font-size: 13px;&quot;&gt;&lt;br style=&quot;font-size: 13px;&quot;&gt;不压缩：为了处理HRS的登录页面内嵌的sso域名（映射成固定ip）&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;" vertex="1" parent="1">
-          <mxGeometry x="240" y="2040" width="390" height="60" as="geometry" />
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-21" value="HTTP/1.1：nginx开源版本不支持配置 HTTP/2 upstream&lt;div style=&quot;font-size: 14px;&quot;&gt;&lt;br style=&quot;font-size: 14px;&quot;&gt;不压缩：为了处理HRS的登录页面内嵌的sso域名（映射成固定ip）&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="240" y="2040" width="470" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-22" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1000" y="1930" as="sourcePoint" />
+            <mxPoint x="980" y="2110" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
