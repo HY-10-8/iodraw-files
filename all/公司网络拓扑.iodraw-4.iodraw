@@ -172,7 +172,7 @@
           <mxGeometry x="760" y="1760" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-9" value="公&lt;div&gt;司&lt;/div&gt;&lt;div&gt;防&lt;/div&gt;&lt;div&gt;火&lt;/div&gt;&lt;div&gt;墙&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="640" y="1640" width="40" height="320" as="geometry" />
+          <mxGeometry x="640" y="1640" width="40" height="300" as="geometry" />
         </mxCell>
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-10" value="DNS" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="480" y="1600" width="120" height="60" as="geometry" />
