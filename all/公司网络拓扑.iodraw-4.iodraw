@@ -196,7 +196,13 @@
           <mxGeometry x="370" y="1730" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-19" value="HTTP/2 + 透传压缩方式" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="880" y="1720" width="60" height="30" as="geometry" />
+          <mxGeometry x="880" y="1720" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-20" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="1940" as="sourcePoint" />
+            <mxPoint x="310" y="1890" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
