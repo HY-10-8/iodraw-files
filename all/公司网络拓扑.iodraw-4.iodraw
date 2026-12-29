@@ -213,6 +213,9 @@
             <mxPoint x="950" y="2040" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-23" value="需要返回content-length" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="915" y="2055" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
