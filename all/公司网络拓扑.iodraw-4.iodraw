@@ -192,6 +192,9 @@
         <mxCell id="A3EZ9AEWaBtrhwIt9uCl-17" value="HTTP/1.1 + gzip" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="150" y="1720" width="110" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="A3EZ9AEWaBtrhwIt9uCl-18" value="HTTP/1.1 + 不压缩" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1730" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
