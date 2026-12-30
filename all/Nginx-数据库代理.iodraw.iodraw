@@ -44,7 +44,10 @@
           <mxGeometry x="40" y="130" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-15" value="通过类似过滤器的原理，解析请求内容" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="440" y="520" width="240" height="50" as="geometry" />
+          <mxGeometry x="440" y="520" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="hDAykWDxtMEsiIXZx8Ju-16" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="100" width="450" height="540" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
