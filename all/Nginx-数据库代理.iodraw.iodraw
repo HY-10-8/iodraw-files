@@ -47,7 +47,7 @@
           <mxGeometry x="440" y="520" width="240" height="80" as="geometry" />
         </mxCell>
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-16" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
-          <mxGeometry x="250" y="160" width="450" height="480" as="geometry" />
+          <mxGeometry x="240" y="160" width="480" height="480" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
