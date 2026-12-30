@@ -40,13 +40,7 @@
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-3" value="NJS插件" style="whiteSpace=wrap;html=1;" vertex="1" parent="hDAykWDxtMEsiIXZx8Ju-14">
           <mxGeometry x="40" y="10" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="hDAykWDxtMEsiIXZx8Ju-9" value="自定义C语言插件" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="hDAykWDxtMEsiIXZx8Ju-14">
-          <mxGeometry x="40" y="130" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="hDAykWDxtMEsiIXZx8Ju-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hDAykWDxtMEsiIXZx8Ju-15" target="hDAykWDxtMEsiIXZx8Ju-9">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="hDAykWDxtMEsiIXZx8Ju-15" value="&lt;div&gt;Ngnx本身支持&lt;/div&gt;通过类似过滤器的原理，解析请求内容" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;horizontal=1;" vertex="1" parent="1">
+        <mxCell id="hDAykWDxtMEsiIXZx8Ju-15" value="&lt;div&gt;Ngnx本身支持这些语言实现的插件&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;通过类似过滤器的原理，解析请求内容" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;horizontal=1;" vertex="1" parent="1">
           <mxGeometry x="440" y="520" width="240" height="80" as="geometry" />
         </mxCell>
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-16" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
@@ -54,6 +48,9 @@
         </mxCell>
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-17" value="NGINX" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="hDAykWDxtMEsiIXZx8Ju-16">
           <mxGeometry x="40" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hDAykWDxtMEsiIXZx8Ju-9" value="自定义C语言插件" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="hDAykWDxtMEsiIXZx8Ju-16">
+          <mxGeometry x="240" y="240" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
