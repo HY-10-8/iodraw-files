@@ -43,14 +43,14 @@
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-9" value="自定义C语言插件" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="hDAykWDxtMEsiIXZx8Ju-14">
           <mxGeometry x="40" y="130" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="hDAykWDxtMEsiIXZx8Ju-15" value="通过类似过滤器的原理，解析请求内容" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="hDAykWDxtMEsiIXZx8Ju-15" value="通过类似过滤器的原理，解析请求内容" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;horizontal=0;" vertex="1" parent="1">
           <mxGeometry x="440" y="520" width="240" height="80" as="geometry" />
         </mxCell>
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-16" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
           <mxGeometry x="240" y="160" width="480" height="480" as="geometry" />
         </mxCell>
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-17" value="NGINX" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;" vertex="1" parent="hDAykWDxtMEsiIXZx8Ju-16">
-          <mxGeometry x="40" y="10" width="80" height="30" as="geometry" />
+          <mxGeometry x="40" width="80" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
