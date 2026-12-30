@@ -40,6 +40,9 @@
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-9" value="自定义C语言插件" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="480" y="440" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="hDAykWDxtMEsiIXZx8Ju-14" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="310" width="200" height="200" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
