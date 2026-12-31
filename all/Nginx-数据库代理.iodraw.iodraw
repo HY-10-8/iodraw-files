@@ -64,9 +64,6 @@
         <mxCell id="Va4dTInheG-GGabmMh6t-2" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
           <mxGeometry x="280" y="840" width="640" height="520" as="geometry" />
         </mxCell>
-        <mxCell id="Va4dTInheG-GGabmMh6t-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="Va4dTInheG-GGabmMh6t-2" source="Va4dTInheG-GGabmMh6t-5" target="Va4dTInheG-GGabmMh6t-6">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-4" value="工作进程1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="Va4dTInheG-GGabmMh6t-2">
           <mxGeometry x="80" y="40" width="120" height="60" as="geometry" />
         </mxCell>
@@ -105,6 +102,9 @@
         </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Va4dTInheG-GGabmMh6t-5" target="Va4dTInheG-GGabmMh6t-3">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Va4dTInheG-GGabmMh6t-18" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="720" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
