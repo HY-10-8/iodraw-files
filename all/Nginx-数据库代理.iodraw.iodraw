@@ -104,7 +104,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-18" value="access.log - 请求/访问日志&lt;br&gt;error.log - 运行日志" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="480" y="720" width="380" height="30" as="geometry" />
+          <mxGeometry x="480" y="720" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Va4dTInheG-GGabmMh6t-19" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="Va4dTInheG-GGabmMh6t-18">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="370" y="830" as="sourcePoint" />
+            <mxPoint x="420" y="780" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
