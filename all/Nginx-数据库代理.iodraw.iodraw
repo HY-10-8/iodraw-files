@@ -52,11 +52,14 @@
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-9" value="自定义C语言插件" style="rounded=0;whiteSpace=wrap;html=1;" parent="hDAykWDxtMEsiIXZx8Ju-16" vertex="1">
           <mxGeometry x="240" y="240" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="Va4dTInheG-GGabmMh6t-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="Va4dTInheG-GGabmMh6t-1" value="客户端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="1000" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-2" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
           <mxGeometry x="280" y="840" width="640" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="Va4dTInheG-GGabmMh6t-3" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="1000" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
