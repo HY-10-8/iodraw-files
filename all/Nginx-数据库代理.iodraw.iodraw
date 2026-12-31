@@ -52,6 +52,9 @@
         <mxCell id="hDAykWDxtMEsiIXZx8Ju-9" value="自定义C语言插件" style="rounded=0;whiteSpace=wrap;html=1;" parent="hDAykWDxtMEsiIXZx8Ju-16" vertex="1">
           <mxGeometry x="240" y="240" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="Va4dTInheG-GGabmMh6t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Va4dTInheG-GGabmMh6t-1" target="Va4dTInheG-GGabmMh6t-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-1" value="客户端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="1000" width="120" height="60" as="geometry" />
         </mxCell>
@@ -69,6 +72,9 @@
         </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-7" value="Postgresql2" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="Va4dTInheG-GGabmMh6t-2">
           <mxGeometry x="200" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Va4dTInheG-GGabmMh6t-8" value="Oraacle1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="Va4dTInheG-GGabmMh6t-2">
+          <mxGeometry x="200" y="401" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-3" value="数据库" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1040" y="1000" width="120" height="60" as="geometry" />
