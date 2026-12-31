@@ -67,8 +67,11 @@
         <mxCell id="Va4dTInheG-GGabmMh6t-4" value="工作进程1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="Va4dTInheG-GGabmMh6t-2">
           <mxGeometry x="80" y="40" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="Va4dTInheG-GGabmMh6t-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="Va4dTInheG-GGabmMh6t-2" source="Va4dTInheG-GGabmMh6t-5" target="Va4dTInheG-GGabmMh6t-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-5" value="工作进程2" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="Va4dTInheG-GGabmMh6t-2">
-          <mxGeometry x="80" y="120" width="120" height="60" as="geometry" />
+          <mxGeometry x="80" y="160" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="Va4dTInheG-GGabmMh6t-6" value="Postgresql1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="Va4dTInheG-GGabmMh6t-2">
           <mxGeometry x="200" y="240" width="120" height="60" as="geometry" />
